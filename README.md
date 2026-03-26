@@ -27,8 +27,8 @@ Here are a few applications I've engineered. Feel free to explore my repositorie
 
 ## 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rathee-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&v=1" alt="Himanshu's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rathee-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&v=1" alt="Himanshu's Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rathee-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Himanshu's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rathee-dev&theme=tokyonight&hide_border=true&background=0D1117" alt="Himanshu's GitHub Streak" />
 </div>
 
 ## 🤝 Let's Connect!
