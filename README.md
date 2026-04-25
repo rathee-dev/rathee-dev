@@ -4,7 +4,7 @@
 Welcome to my GitHub! I am a Computer Science engineering student (2024-2028) and an enthusiastic Android Developer. I focus on building robust, scalable mobile applications using Kotlin and modern Android architecture. I prefer writing clean code and creating attractive, user-centric designs.
 
 ## 🚀 About Me
-* 🎓 **B.Tech CSE Student** at Dronacharya College of Engineering (CGPA: 8.90).
+* 🎓 **B.Tech CSE Student** at Dronacharya College of Engineering (CGPA: 9.01).
 * 💻 Currently solving **Data Structures & Algorithms (DSA)** problems in Java.
 * 🛠️ Building Android applications using **Kotlin, MVVM architecture, and Retrofit**.
 * 🌱 Currently expanding my skills by learning **Room Database and Firebase** fundamentals.
