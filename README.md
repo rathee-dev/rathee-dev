@@ -5,7 +5,7 @@ Welcome to my GitHub! I am a Computer Science engineering student (2024-2028) an
 
 ## 🚀 About Me
 * 🎓 **B.Tech CSE Student** at Dronacharya College of Engineering (CGPA: 9.01).
-* 💻 Currently solving **Data Structures & Algorithms (DSA)** problems in Java.
+* 💻 Currently solving **Data Structures & Algorithms (DSA)** problems in Java/C++.
 * 🛠️ Building Android applications using **Kotlin, MVVM architecture, and Retrofit**.
 * 🌱 Currently expanding my skills by learning **Room Database and Firebase** fundamentals.
 * 📫 How to reach me: **himanshu20050118rathee@gmail.com**
